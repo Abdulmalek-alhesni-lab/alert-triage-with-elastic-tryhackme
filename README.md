@@ -322,17 +322,10 @@ THats solve ! we need escalate this incident to senior with proper document othe
 
 Thank You !
 
-## Original Source
-
-https://medium.com/@abbasmurshidm/tryhackme-alert-triage-with-elastic-6777141f16eb
-
 ## Attribution
-
-A huge credit to  Abbas Murshid for creating the
-original documentation featured in this repository!
-
-I have completed this learning path myself and am
-sharing these materials here as evidence of my course
-completion and to track my personal learning journey.
+A huge credit to Abbas Murshid for creating the original documentation featured in this repository!
+I have completed this learning path myself and am sharing these materials here as evidence
+of my course completion and to track my personal learning journey.
+Thanks for reading
 
 Thanks for reading.
